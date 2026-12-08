@@ -1,4 +1,4 @@
-# 청약지키미(Chungyak_Jikimmy) → GitHub Pages (https://pajussanai.github.io/Chungyak_Jikimmy/)
+# 청약지키미(Chungyak_Jikimmy) → GitHub Pages (https://pajussanai.github.io/housing-calendar/)
 #
 # 흐름: 데이터(web/data/v1) 검사 → 정적 분석 → Flutter 웹 빌드(하위 경로) → 빌드 결과 검사 → Pages 배포
 # - DB·공공데이터 API에 접속하지 않으며 비밀값(Secrets)을 쓰지 않는다.
@@ -41,12 +41,12 @@ jobs:
       - name: Analyze
         run: flutter analyze
 
-      - name: Build (base href /Chungyak_Jikimmy/)
-        run: flutter build web --release --base-href /Chungyak_Jikimmy/
+      - name: Build (base href /housing-calendar/)
+        run: flutter build web --release --base-href /housing-calendar/
 
       - name: Check build output
         run: |
-          grep -q '<base href="/Chungyak_Jikimmy/">' build/web/index.html
+          grep -q '<base href="/housing-calendar/">' build/web/index.html
           dart run tool/verify_data.dart build/web/data/v1
           if find build/web -name '*.map' | grep -q .; then echo 'source map found'; exit 1; fi
 

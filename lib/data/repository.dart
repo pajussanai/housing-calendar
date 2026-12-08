@@ -1,7 +1,7 @@
 // 정적 JSON v2 읽기. DB·API 키 없이 같은 사이트의 data/v1/ 아래 파일만 읽는다.
 // 월 파일·상세 파일 모두 index.json에 적힌 경로를 쓴다(파일명을 만들지 않음).
 // 받은 바이트의 SHA-256이 기대 해시와 다르면 쓰지 않는다.
-// 경로는 페이지 주소 기준 상대 경로라 GitHub Pages 하위 경로(/Chungyak_Jikimmy/)에서도 같은 사이트 안을 읽는다.
+// 경로는 페이지 주소 기준 상대 경로라 GitHub Pages 하위 경로(/housing-calendar/)에서도 같은 사이트 안을 읽는다.
 import 'dart:convert';
 import 'dart:typed_data';
 
